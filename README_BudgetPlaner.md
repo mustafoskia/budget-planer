@@ -188,6 +188,4 @@ curl -X DELETE http://localhost:8080/api/entries/1
 - **Docker Build scheitert wegen Go-Version**:  
   - Dockerfile auf **golang:1.24.x** setzen **oder** `go.mod` anpassen (`go 1.22`).
 
----
 
-Viel Erfolg mit deinem Budget-Planer!
