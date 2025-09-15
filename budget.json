@@ -1,16 +1,16 @@
 [
   {
-    "id": 1,
-    "date": "2025-06-26",
-    "description": "Nutten",
-    "amount": 0.03,
-    "category": "Ausgaben"
+    "id": 3,
+    "date": "2025-09-17",
+    "description": "Lohn",
+    "amount": 5000,
+    "category": "Einnahmen"
   },
   {
-    "id": 2,
-    "date": "2025-06-26",
-    "description": "Nutten",
-    "amount": 0.04,
-    "category": "Ausgaben"
+    "id": 4,
+    "date": "2023-02-15",
+    "description": "Lohn",
+    "amount": 5000,
+    "category": "Einnahmen"
   }
 ]

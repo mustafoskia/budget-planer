@@ -7,6 +7,8 @@
 </head>
 <body>
 <h1>Budget Planer</h1>
+
+<!-- Monats-Auswertung (aktueller Monat) -->
 <section id="summary">
     <h2>Auswertung (aktueller Monat)</h2>
     <div id="summary-content">
@@ -15,10 +17,25 @@
         <span>Saldo: <b id="sum-balance">0.00 CHF</b></span>
     </div>
 </section>
+
+<!-- Jahresübersicht: wählbares Jahr -->
+<section id="year-summary">
+    <h2>Jahresübersicht</h2>
+    <div style="display:flex;gap:1rem;align-items:center;justify-content:center;flex-wrap:wrap">
+        <label for="year-select">Jahr:</label>
+        <select id="year-select"></select>
+        <span>Einnahmen: <b id="year-income">0.00 CHF</b></span> |
+        <span>Ausgaben: <b id="year-expense">0.00 CHF</b></span> |
+        <span>Saldo: <b id="year-balance">0.00 CHF</b></span>
+    </div>
+</section>
+
+<!-- Chart für das gewählte Jahr -->
 <section id="chart-section">
     <h2>Monatsvergleich (Einnahmen & Ausgaben)</h2>
     <canvas id="barChart" width="700" height="300"></canvas>
 </section>
+
 <section id="add-entry">
     <h2>Neuen Eintrag hinzufügen</h2>
     <form id="entry-form">
@@ -51,6 +68,7 @@
         </tbody>
     </table>
 </section>
+
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <script src="app.js"></script>
 </body>

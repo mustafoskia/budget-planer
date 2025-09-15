@@ -1,0 +1,28 @@
+# --- .dockerignore ---
+# Ignoriere alles, was nicht ins Image muss
+
+# VCS & Editor
+.git
+.gitignore
+.vscode
+.idea
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Builds / Binaries
+budget-planer
+*.exe
+*.out
+*.test
+
+# Node/Frontend build artefacts (falls später hinzugefügt)
+node_modules
+dist
+build
+
+# Logs & temp
+*.log
+tmp
