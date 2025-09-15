@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "date": "2025-06-26",
+    "description": "Nutten",
+    "amount": 0.03,
+    "category": "Ausgaben"
+  },
+  {
+    "id": 2,
+    "date": "2025-06-26",
+    "description": "Nutten",
+    "amount": 0.04,
+    "category": "Ausgaben"
+  }
+]

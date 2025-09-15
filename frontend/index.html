@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Budget Planer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h1>Budget Planer</h1>
+<section id="summary">
+    <h2>Auswertung (aktueller Monat)</h2>
+    <div id="summary-content">
+        <span>Einnahmen: <b id="sum-income">0.00 CHF</b></span> |
+        <span>Ausgaben: <b id="sum-expense">0.00 CHF</b></span> |
+        <span>Saldo: <b id="sum-balance">0.00 CHF</b></span>
+    </div>
+</section>
+<section id="chart-section">
+    <h2>Monatsvergleich (Einnahmen & Ausgaben)</h2>
+    <canvas id="barChart" width="700" height="300"></canvas>
+</section>
+<section id="add-entry">
+    <h2>Neuen Eintrag hinzufügen</h2>
+    <form id="entry-form">
+        <input type="date" id="date" required>
+        <input type="text" id="description" placeholder="Beschreibung" required>
+        <input type="number" step="0.01" id="amount" placeholder="Betrag" required>
+        <select id="category" required>
+            <option value="">Kategorie wählen</option>
+            <option value="Einnahmen">Einnahmen</option>
+            <option value="Ausgaben">Ausgaben</option>
+        </select>
+        <button type="submit">Hinzufügen</button>
+    </form>
+</section>
+
+<section id="entries">
+    <h2>Budget Einträge</h2>
+    <table>
+        <thead>
+        <tr>
+            <th>Datum</th>
+            <th>Beschreibung</th>
+            <th>Betrag</th>
+            <th>Kategorie</th>
+            <th>Aktionen</th>
+        </tr>
+        </thead>
+        <tbody id="entries-table-body">
+        <!-- Einträge werden hier angezeigt -->
+        </tbody>
+    </table>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
